@@ -7,7 +7,7 @@
     "applicationVersion": {
       "version": "0.0.1"
     },
-    "title": "SAles App",
+    "title": "SAles Applications",
     "description": "{{appDescription}}",
     "resources": "resources.json",
     "sourceTemplate": {
